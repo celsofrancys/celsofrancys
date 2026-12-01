@@ -19,14 +19,14 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou estudante do **3.º período de Sistemas de Informação** na Universidade Estácio e formado como **Administrador de Banco de Dados** pelo **IFRS** (concluído em 06/2026)[cite: 2].
+Sou estudante do **3.º período de Sistemas de Informação** na Universidade Estácio e formado como **Administrador de Banco de Dados** pelo **IFRS** (concluído em 06/2026).
 
-Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a precisão das informações faz diferença real[cite: 2, 3]. Na operação diária com sistemas ERP corporativos (**TASY** e **Oracle Forms / Oracle Database**), atuo na validação, conferência, conciliação e integridade de registros — além de ter experiência prática com diagnóstico de conectividade, testes em roteadores/periféricos e suporte operacional[cite: 2, 3].
+Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a precisão das informações faz diferença real. Na operação diária com sistemas ERP corporativos (**TASY** e **Oracle Forms / Oracle Database**), atuo na validação, conferência, conciliação e integridade de registros — além de ter experiência prática com diagnóstico de conectividade, testes em roteadores/periféricos e suporte operacional.
 
 * 🎯 **Objetivo:** Oportunidade de estágio ou posição inicial em **Banco de Dados, Dados, Suporte Técnico ou Desenvolvimento**
 * 🎓 **Graduação:** Bacharelado em Sistemas de Informação — Universidade Estácio *(3.º período, cursando)*
 * 📜 **Formação técnica:** Administrador de Banco de Dados — IFRS *(concluído em 06/2026)*
-* 🌎 **Idiomas:** Inglês Intermediário — leitura técnica e comunicação *(cursando nível avançado na K.education)*[cite: 2]
+* 🌎 **Idiomas:** Inglês Intermediário — leitura técnica e comunicação *(cursando nível avançado na K.education)*
 
 ---
 
@@ -37,7 +37,7 @@ Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a pre
 | **Bancos de Dados & SQL** | SQL, PostgreSQL, MySQL, Oracle Database |
 | **Programação & Ferramentas** | Lógica de Programação, Visual Studio, Visual C++ |
 | **Sistemas & Dados** | Operação, validação e integridade de dados em ERPs (TASY, Oracle Forms) |
-| **Infraestrutura & Suporte** | Diagnóstico de redes e conectividade, periféricos, Windows, Excel e Word[cite: 2, 3] |
+| **Infraestrutura & Suporte** | Diagnóstico de redes e conectividade, periféricos, Windows, Excel e Word |
 
 ---
 
@@ -50,4 +50,4 @@ Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a pre
 ### 📫 Contato
 
 * **LinkedIn:** [linkedin.com/in/celsofrancys](https://www.linkedin.com/in/celsofrancys/)
-* **E-mail:** `celsofrancys@gmail.com`[cite: 2]
+* **E-mail:** `celsofrancys@gmail.com`
