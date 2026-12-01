@@ -1,16 +1,17 @@
-## Hi there 👋
+### Olá, eu sou o Celso 👋
 
-<!--
-**celsofrancys/celsofrancys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de TI (3º período, EAD) em transição para a área de tecnologia, com foco em **[escreva sua área, ex: Desenvolvimento Web / Back-end / Redes e Infraestrutura]**.
 
-Here are some ideas to get you started:
+- 💻 Atualmente estudando: **[ex: HTML, CSS, JavaScript, Python, SQL, Linux, Redes]**
+- 🛠️ Explorando no dia a dia: **[ex: Git/GitHub, automação, APIs, monitoramento de rede]**
+- 🎯 Objetivo: **[ex: vaga de estágio ou desenvolvedor/suporte júnior]**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📂 Projetos em destaque
+- **[Nome do Projeto 1]** — *[breve descrição do problema que resolve]* · [Demo / Repo](link)
+- **[Nome do Projeto 2]** — *[breve descrição do problema que resolve]* · [Demo / Repo](link)
+
+### 📫 Contato
+- LinkedIn: **[seu link do LinkedIn]**
+- E-mail: **[seu e-mail profissional]**
