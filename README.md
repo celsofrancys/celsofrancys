@@ -41,9 +41,10 @@ Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a pre
 
 ---
 
-### 📂 Projeto em Destaque
+### 📂 Projetos em Destaque
 
-* **[Burger and Tech](https://celsofrancys.github.io/burger-and-tech/)** — Projeto web publicado no GitHub Pages. *(Se quiser, edite esta frase com a descrição exata do que o projeto faz e das tecnologias usadas nele.)*
+- **[PulseSec — Central Interativa de Cibersegurança](https://celsofrancys.github.io/pulsesec/)** — Painel interativo de Threat Intelligence e Blue Team/SOC com globo 3D de ameaças, analisador de logs (SSH/Web/Firewall), inspetor heurístico de URLs/phishing, laboratório de entropia e geração de senhas via Web Crypto API e playbooks de resposta a incidentes (`HTML5 Canvas`, `Tailwind CSS`, `JavaScript ES6+`).
+- **[Burger and Tech](https://celsofrancys.github.io/burger-and-tech/)** — Projeto web publicado no GitHub Pages.
 
 ---
 
