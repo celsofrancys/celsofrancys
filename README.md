@@ -12,7 +12,6 @@
   <a href="mailto:celsofrancys@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
-  <img src="https://img.shields.io/badge/Localização-São%20Luís%2C%20MA-1f2937?style=for-the-badge" alt="São Luís - MA">
 </p>
 
 ---
@@ -23,10 +22,10 @@ Sou estudante do **3.º período de Sistemas de Informação** na Universidade E
 
 Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a precisão das informações faz diferença real. Na operação diária com sistemas ERP corporativos (**TASY** e **Oracle Forms / Oracle Database**), atuo na validação, conferência, conciliação e integridade de registros — além de ter experiência prática com diagnóstico de conectividade, testes em roteadores/periféricos e suporte operacional.
 
-* 🎯 **Objetivo:** Oportunidade de estágio ou posição inicial em **Banco de Dados, Dados, Suporte Técnico ou Desenvolvimento**
-* 🎓 **Graduação:** Bacharelado em Sistemas de Informação — Universidade Estácio *(3.º período, cursando)*
-* 📜 **Formação técnica:** Administrador de Banco de Dados — IFRS *(concluído em 06/2026)*
-* 🌎 **Idiomas:** Inglês Intermediário — leitura técnica e comunicação *(cursando nível avançado na K.education)*
+- 🎯 **Objetivo:** Oportunidade de estágio ou posição inicial em **Banco de Dados, Dados, Suporte Técnico ou Desenvolvimento**
+- 🎓 **Graduação:** Bacharelado em Sistemas de Informação — Universidade Estácio *(3.º período, cursando)*
+- 📜 **Formação técnica:** Administrador de Banco de Dados — IFRS *(concluído em 06/2026)*
+- 🌎 **Idiomas:** Inglês Intermediário — leitura técnica e comunicação *(cursando nível avançado na K.education)*
 
 ---
 
@@ -50,5 +49,5 @@ Trago na bagagem a rotina de ambientes de alta criticidade e demanda, onde a pre
 
 ### 📫 Contato
 
-* **LinkedIn:** [linkedin.com/in/celsofrancys](https://www.linkedin.com/in/celsofrancys/)
-* **E-mail:** `celsofrancys@gmail.com`
+- **LinkedIn:** [linkedin.com/in/celsofrancys](https://www.linkedin.com/in/celsofrancys/)
+- **E-mail:** `celsofrancys@gmail.com`
